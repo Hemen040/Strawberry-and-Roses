@@ -1,106 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Strawberry and Roses</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strawberry and Roses</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <header>
-      <h1>Strawberry and Roses</h1>
+  <header class="site-header">
+    <h1>Strawberry and Roses</h1>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
 
-        <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="menu.html">Menu</a>
-        <a href="careers.html">Careers</a>
-        </nav>
-    </header>
-
-<main>
-    <section>
-
-        <h2>Welcome to The Cozy Corner Café</h2>
-
-        <p>
-            A perfect place to relax, enjoy delicious coffee,
-            and create beautiful memories.
-        </p>
-
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A little place to slow down</p>
+        <h2>Welcome to<br>Strawberry and Roses</h2>
+        <span class="flourish" aria-hidden="true">✦　♥　✦</span>
+        <p>A perfect place to taste the difference that real ingredients and passionate preparation make.</p>
+      </div>
     </section>
 
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">Made with love</p>
+        <h2>Our Menu</h2>
+        <p>A few favorites, made with love.</p>
+      </div>
 
-<hr>
+      <div class="menu-grid">
+        <section class="menu-category" aria-labelledby="drinks-heading">
+          <h3 id="drinks-heading">Drinks</h3>
+          <div class="menu-items">
+            <article class="food-card">
+              <img src="images/cappuccino.jpg" alt="A cup of cappuccino">
+              <h4>Cappuccino</h4>
+              <p>Regular cappuccino but done exceedingly well.</p>
+            </article>
+            <article class="food-card">
+              <img src="images/cranberry.jpg" alt="A glass of cranberry Spritz">
+              <h4>Cranberry Spritz</h4>
+              <p>Inspired by classic seasonal flavors.</p>
+            </article>
+          </div>
+        </section>
 
+        <section class="menu-category" aria-labelledby="desserts-heading">
+          <h3 id="desserts-heading">Desserts</h3>
+          <div class="menu-items">
+            <article class="food-card">
+              <img src="images/redberrypavlova.jpg" alt="Red berry Pavlova">
+              <h4>Red berry Pavlova</h4>
+              <p>Meringue, Chantilly cream, fresh fruit.</p>
+            </article>
+            <article class="food-card">
+              <img src="images/swissroll.jpg" alt="Chocolate Swiss Roll Cake">
+              <h4>Chocolate Swiss Roll Cake</h4>
+              <p>Rich cream cheese icing and silky chocolate ganache.</p>
+            </article>
+          </div>
+        </section>
 
-<section id="menu">
+        <section class="menu-category" aria-labelledby="food-heading">
+          <h3 id="food-heading">Food</h3>
+          <div class="menu-items">
+            <article class="food-card">
+              <img src="images/tortellini.jpg" alt="Creamy tortellini pasta">
+              <h4>Chicken Tortellini Alfredo</h4>
+              <p>Cheese-filled pasta in creamy Alfredo sauce.</p>
+            </article>
+            <article class="food-card">
+              <img src="images/shakshouka.jpg" alt="Shakshouka">
+              <h4>Shakshouka</h4>
+              <p>Simple yet bold flavors and spices.</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
 
-    <h2>Our Menu</h2>
-    <p>A few favorites, made with love.</p>
+    <section class="price-section" aria-label="Menu prices">
+      <table>
+        <thead>
+          <tr><th>Food</th><th>Price</th><th>Drink</th><th>Price</th><th>Dessert</th><th>Price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Shakshouka</td><td>$6.00</td><td>Cranberry Spritz</td><td>$3.00</td><td>Chocolate Swiss Roll Cake</td><td>$6.00</td></tr>
+          <tr><td>Chicken Tortellini Alfredo</td><td>$5.00</td><td>Cappuccino</td><td>$2.00</td><td>Red berry Pavlova</td><td>$7.00</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
 
-    <h3>Drinks</h3>
-
-    <div>
-        <img src="images/cappuccino.jpg"
-             alt="A cup of cappuccino" width="250px" height="250px">
-        <h4>Cappuccino</h4>
-        <p>Regular cappuccino but done exceedingly well</p>
-        
+  <footer class="site-footer">
+    <h2>Visit Our Cafe</h2>
+    <div class="footer-content">
+      <iframe src="https://www.google.com/maps?q=Addis%20Ababa,Ethiopia&output=embed" title="Map of Addis Ababa" loading="lazy"></iframe>
+      <div class="footer-info">
+        <a href="contact.html">Contact</a>
+        <p>&copy; 2026 Strawberry and Roses. All rights reserved.</p>
+      </div>
     </div>
-    <div>
-        <img src="images/cranberry.jpg"
-             alt="A glass of cranberry Spritz" width="250px" height="250px">
-        <h4>Cranberry Spritz</h4>
-        <p>Inspired by classic seasonal flavors</p>
-        
-    </div>
-
-    <h3>Desserts</h3>
-
-    <div>
-        <img src="images/red berry pavlova.webp" alt="Image of red berry Pavlova" width="250px" height="250px">
-         <h4> Red berry Pavlova</h4>
-        <p>Meringue, Chantilly cream, fresh fruit</p>
-    </div>
-
-    <div>
-        <img src="images/swiss roll.jpg"
-             alt="Image of Chocolate Swiss Roll Cake" width="250px" height="250px">
-        <h4>Chocolate Swiss Roll Cake</h4>
-        <p>Wrapped around a rich cream cheese icing, and covered in a silky chocolate ganache</p>
-    </div>
-
-    <h3>Food</h3>
-
-    <div>
-        <img src="images/tortellini.jpg"
-             alt="Creamy tortellini pasta" width="250px" height="250px">
-        <h4>Chicken Tortellini Alfredo</h4>
-        <p>Cheese-filled pasta in creamy Alfredo sauce.</p>
-    </div>
-
-    <div>
-        <img src="images/shakshouka.jpg"
-             alt="Shakshouka image" width="250px" height="250px">
-        <h4>Shakshouka</h4>
-        <p>Simple yet bold flavors and spices</p>
-    </div>
-
-</section>
-</main>
-
-<footer>
-<hr>
-<h2>Visit Our Cafe</h2>
-<iframe src="https://www.google.com/maps?q=Addis%20Ababa,Ethiopia&output=embed"
-width="300" height="200" title="Example Frame"></iframe>
-
-<hr>
-<a href="contact.html">Contact</a>
-<br>
-<p>&copy; 2026 Strawberry and Roses. All rights reserved.</p>
-
-</footer>
+  </footer>
 </body>
 </html>
